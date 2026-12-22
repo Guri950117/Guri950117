@@ -48,19 +48,19 @@ Advitiya IIT Ropar Hackathon 2026
 
 ---
 
+### 📌 Featured Projects
+
+- 🚌 **[LOCOBUS](https://github.com/lucifer77h/LOCOBUS)** — Flutter real-time bus tracking app; National Finalist (Top 5 teams), Smart India Hackathon 2025
+- ⚡ **[SMART HUB](https://github.com/lucifer77h/Smart-hub)** — Backend services and database integration; Advitiya IIT Ropar Hackathon 2026
+- 🌐 **[Portfolio](https://github.com/Guri950117/portfolio)** — Personal portfolio website built with Next.js and Tailwind CSS
+
+---
+
 ### 📬 Availability & Contact
 - 💼 Open to paid part-time remote Flutter internships, 3-4 hours per day alongside college
 - 🔗 LinkedIn: https://www.linkedin.com/in/gurpreet96011
 
 ---
-
-### 📊 GitHub Stats
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Guri950117&theme=github_dark)
-
----
-
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Guri950117&theme=github_dark)
 
 ### 💡 Strengths
 
