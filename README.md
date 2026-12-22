@@ -1,43 +1,56 @@
-<h1 align="center">Hi 👋, I'm Gurpreet</h1>
+<h1 align="center">Hi 👋, I'm Gurpreet Singh</h1>
 
 <p align="center">
-Flutter Developer • Hackathon Finalist • Frontend Enthusiast
+Flutter Developer • 3rd Year BTech CSE • Hackathon Finalist
 </p>
 
 ---
 
 ### 🚀 About Me
-- 🎓 3nd Year B.Tech CSE Student  
-- 📱 Building mobile apps using Flutter, Firebase & FastAPI  
-- 🧠 Interested in AI,App Development, Cybersecurity & Real-time systems  
-- 🏆 2nd Runner-Up – IIT Jammu Hackathon  
-- 🥇 Smart India Hackathon Finalist (Top 5 Teams)  
+- 🎓 3rd Year BTech CSE student at I.K. Gujral Punjab Technical University
+- 📱 Flutter Developer building mobile apps using Flutter, Firebase & FastAPI
+- 🧠 Interested in AI, App Development, Cybersecurity & Real-time systems
+- 🏆 2nd Runner-Up – IIT Jammu Hackathon
+- 🥇 Smart India Hackathon Finalist (Top 5 Teams)
+- 📍 Jalandhar, Punjab, India
+
+---
+
+### 💼 Experience
+
+**Flutter Developer Intern** — RamScript Private Limited (May 2026 - July 2026)  
+Flutter app development, UI implementation, API integration, debugging
 
 ---
 
 ### 🛠 Tech Stack
-Flutter • Dart • Firebase • FastAPI • Python • C++
-
+Flutter • Dart • Firebase (Firestore, Authentication, Cloud Messaging) • FastAPI • Python • C++ • Kotlin • REST APIs (Basic) • State Management (Basic) • Git • GitHub • Android Studio
 
 ---
 
 ### 🏆 Hackathon Achievements
 
-🥈 **2nd Runner-Up (Nationwide)**  
-ISEA IIT Jammu — TRISHUL X (2025)  
-→ Built a fraud & phishing detection app using Flutter  
+🥈 **TRISHUL X — 2nd Runner-Up**  
+ISEA IIT Jammu Hackathon 2025  
+→ Built a fraud & phishing detection app using Flutter
 
-🏅 **National Finalist (Top 5 Teams)**  
-Smart India Hackathon 2025 — LOCOBUS  
-→ Developed a real-time bus tracking system  
+🏅 **LOCOBUS — National Finalist (Top 5)**  
+Smart India Hackathon 2025  
+→ Developed a real-time bus tracking system
 
-🎯 **Top 30 (Punjab Level)**  
-Punjab & Sind Bank Hackathon — BACHTAGURU (2025)  
-→ Created an EdTech platform with fraud simulations  
+🎯 **BACHTAGURU — Top 30 Finalist**  
+Punjab & Sind Bank Hackathon 2025  
+→ Created an EdTech platform with fraud simulations
 
-⚡ **Participant**  
-Advitiya IIT Ropar — SMART HUB (2026)  
-→ Worked on backend APIs and database integration  
+⚡ **SMART HUB**  
+Advitiya IIT Ropar Hackathon 2026  
+→ Worked on backend APIs and database integration
+
+---
+
+### 📬 Availability & Contact
+- 💼 Open to paid part-time remote Flutter internships, 3-4 hours per day alongside college
+- 🔗 LinkedIn: https://www.linkedin.com/in/gurpreet96011
 
 ---
 
@@ -55,10 +68,3 @@ Advitiya IIT Ropar — SMART HUB (2026)
 ![API Integration](https://img.shields.io/badge/API%20Integration-%F0%9F%94%97-green)
 ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-%F0%9F%A7%A0-orange)
 ![Rapid Prototyping](https://img.shields.io/badge/Rapid%20Prototyping-%E2%9A%A1-yellow)
-![App Security](https://img.shields.io/badge/App%20Security-%F0%9F%94%92-red)
-
----
-
-### 📫 Contact Me
-- 📧 Email: singh96011@gmail.com  
-- 🔗 LinkedIn: https://www.linkedin.com/in/gurpreet96011/
